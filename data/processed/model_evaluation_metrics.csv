@@ -1,0 +1,4 @@
+Model,MAE_INR,RMSE_INR,MAPE_Pct
+Ridge Regression,443.24,475.61,1.97
+Linear Regression,444.5,476.83,1.98
+Random Forest Regressor,21750.13,28811.83,87.78

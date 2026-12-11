@@ -1,0 +1,89 @@
+/* BudgetPlanner Dark Theme + Header-Band KPI Cards */
+.stApp {
+    background-color: #0B0E14;
+    color: #F1F5F9;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+header[data-testid="stHeader"] {
+    background-color: #0B0E14 !important;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: #11151F;
+    border-right: 1px solid #1F2636;
+}
+
+/* Header-Band KPI Card */
+.hb-card {
+    background-color: #131824;
+    border: 1px solid #1F2636;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.hb-top {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 7px 8px;
+}
+
+.hb-body {
+    padding: 15px 8px 13px 8px;
+}
+
+.hb-val {
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: #F8FAFC;
+    white-space: nowrap;
+}
+
+.hb-sub {
+    font-size: 0.73rem;
+    color: #94A3B8;
+    margin-top: 4px;
+}
+
+/* Standard Monochrome Metric Cards for sub-tabs */
+div[data-testid="stMetric"] {
+    background-color: #131824;
+    border: 1px solid #1F2636;
+    border-radius: 10px;
+    padding: 14px 16px;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #94A3B8 !important;
+    font-size: 0.78rem;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #F8FAFC !important;
+    font-size: 1.35rem;
+}
+
+/* Inputs & Buttons */
+div[data-testid="stTextInput"] input,
+div[data-testid="stNumberInput"] input {
+    background-color: #131824 !important;
+    color: #F8FAFC !important;
+    border: 1px solid #262F42 !important;
+    border-radius: 8px !important;
+}
+
+div.stButton > button,
+div.stDownloadButton > button,
+div.stFormSubmitButton > button {
+    background-color: #1A2130 !important;
+    color: #F8FAFC !important;
+    border: 1px solid #2B354B !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+}
