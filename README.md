@@ -170,5 +170,5 @@ streamlit run app.py
   
   ## 11. Contributors-
       
-* ** Contributors: Likitha M S
-  GitHub: github.com/likithams09
+* Contributors: Likitha M S
+ * GitHub: github.com/likithams09
