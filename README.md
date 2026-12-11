@@ -66,7 +66,35 @@
 
 ---
 
-## 6. Dashboard Preview
+## 6. financial-data-analysis/
+├── .streamlit/
+│   └── config.toml                        # Dark theme settings
+├── assets/
+│   └── style.css                          # Custom KPI card & dark UI styles
+├── data/
+│   ├── raw/
+│   │   └── Daily Household Transactions.csv
+│   └── processed/
+│       ├── cleaned_transactions.csv       # Deduplicated & categorized ledger
+│       ├── monthly_cashflow.csv           # Monthly cashflow summary
+│       ├── budget_vs_actual.csv           # Category budget vs. actual spend
+│       ├── detected_anomalies.csv         # 100 Isolation Forest outliers
+│       ├── subscription_audit.csv         # Recurring subscription charges
+│       ├── model_evaluation_metrics.csv   # MAE, RMSE & MAPE benchmark table
+│       └── future_forecast.csv            # Historical + 3-month forecast
+├── scripts/
+│   ├── 01_data_cleaning.py                # Data audit, cleaning & type split
+│   ├── 02_eda_and_budget.py               # Cashflow & budget variance engine
+│   ├── 03_expense_anomaly_model.py        # Isolation Forest & subscription audit
+│   └── 04_forecasting_model.py            # Regression evaluation & forecast
+├── .gitignore                             # Excludes .venv & cache files
+├── app.py                                 # Main Streamlit dashboard
+├── requirements.txt                       # Python dependencies
+└── README.md                              # Project documentation
+
+---
+
+## 7. Dashboard Preview
 
 * **Live Interactive App:** [![Open BudgetPlanner](https://img.shields.io/badge/Live_Demo-Click_Here_to_Explore-2563EB?style=flat-square)](https://financial-data-analysis-fithijddtqfnzgarvjcdd4.streamlit.app/)
 * **Authentication Portal:** Sign In, Create Account, and One-Click Demo Access.
@@ -76,11 +104,47 @@
 
 ---
 
-## 7. Key Insights & Recommendations
+## 8. Model Evaluation Results
+
+Evaluated chronologically on unseen test months (`Jan 2018 – Aug 2018`):
+
+| Model | MAE (INR) | RMSE (INR) | MAPE (%) |
+| :--- | :---: | :---: | :---: |
+| **Ridge Regression (Selected)** | **443.24** | **475.61** | **1.97%** |
+| Linear Regression | 444.50 | 476.83 | 1.98% |
+| Random Forest Regressor | 21,750.13 | 28,811.83 | 87.78% |
+
+---
+
+## 9. How to Run Locally
+
+```bash
+git clone [https://github.com/likithams09/financial-data-analysis.git](https://github.com/likithams09/financial-data-analysis.git)
+cd financial-data-analysis
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python scripts/01_data_cleaning.py
+python scripts/02_eda_and_budget.py
+python scripts/03_expense_anomaly_model.py
+python scripts/04_forecasting_model.py
+streamlit run app.py
+
+```
+
+## 10. Key Insights & Recommendations
 
 * **High Savings Rate (`68.2%`):** Earned **INR 30,42,397** against **INR 9,66,994** in consumption expenses across `45` months, generating **INR 20,75,404** in net cash savings.
 * **Disciplined Investing:** Routed **INR 27,53,168** into `Mutual Funds`, `PPF`, `Fixed Deposits`, and `Recurring Deposits`.
 * **Top Expense Drivers:** Spending concentrates in **Transportation**, **Household**, **Subscriptions** (`INR 1,14,588` across `13` services), and **Food**.
 * **Actionable Next Steps:**
   * Consolidate overlapping plans among the `13` recurring subscriptions to trim fixed monthly costs.
-  * Build a dedicated sinking fund for lumpy expenses (travel, vehicle
+  * Build a dedicated sinking fund for lumpy expenses (travel, vehicle installments, bulk purchases) flagged by the anomaly model.
+  * Use the **Budget Settings** calculator (`~INR 21,870/month` historical average spend) to enforce a weekly spending cap.
+ 
+  ---
+  
+  11. Contributors-
+      
+Contributors: Likitha M S
+GitHub: github.com/likithams09
