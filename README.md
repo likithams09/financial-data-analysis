@@ -66,31 +66,56 @@
 
 ---
 
+## 6. Project Structure
+
+```text
 financial-data-analysis/
+│
 ├── .streamlit/
-│   └── config.toml                        # Dark theme settings
+│   └── config.toml
+│
 ├── assets/
-│   └── style.css                          # Custom KPI card & dark UI styles
+│   └── style.css
+│
 ├── data/
 │   ├── raw/
 │   │   └── Daily Household Transactions.csv
+│   │
 │   └── processed/
-│       ├── cleaned_transactions.csv       # Deduplicated & categorized ledger
-│       ├── monthly_cashflow.csv           # Monthly cashflow summary
-│       ├── budget_vs_actual.csv           # Category budget vs. actual spend
-│       ├── detected_anomalies.csv         # 100 Isolation Forest outliers
-│       ├── subscription_audit.csv         # Recurring subscription charges
-│       ├── model_evaluation_metrics.csv   # MAE, RMSE & MAPE benchmark table
-│       └── future_forecast.csv            # Historical + 3-month forecast
+│       ├── cleaned_transactions.csv
+│       ├── monthly_cashflow.csv
+│       ├── budget_vs_actual.csv
+│       ├── detected_anomalies.csv
+│       ├── subscription_audit.csv
+│       ├── model_evaluation_metrics.csv
+│       └── future_forecast.csv
+│
 ├── scripts/
-│   ├── 01_data_cleaning.py                # Data audit, cleaning & type split
-│   ├── 02_eda_and_budget.py               # Cashflow & budget variance engine
-│   ├── 03_expense_anomaly_model.py        # Isolation Forest & subscription audit
-│   └── 04_forecasting_model.py            # Regression evaluation & forecast
-├── .gitignore                             # Excludes .venv & cache files
-├── app.py                                 # Main Streamlit dashboard
-├── requirements.txt                       # Python dependencies
-└── README.md                              # Project documentation
+│   ├── 01_data_cleaning.py
+│   ├── 02_eda_and_budget.py
+│   ├── 03_expense_anomaly_model.py
+│   └── 04_forecasting_model.py
+│
+├── .gitignore
+├── app.py
+├── requirements.txt
+└── README.md
+```
+
+### Folder Description
+
+| Folder / File | Description |
+|---|---|
+| `.streamlit/` | Streamlit dashboard configuration |
+| `assets/` | Custom CSS styling |
+| `data/raw/` | Original household transaction dataset |
+| `data/processed/` | Cleaned datasets and analytical outputs |
+| `scripts/` | Data cleaning, EDA, anomaly detection and forecasting scripts |
+| `app.py` | Main interactive Streamlit dashboard |
+| `requirements.txt` | Required Python libraries |
+| `.gitignore` | Files excluded from Git tracking |
+| `README.md` | Project documentation |
+
 ---
 
 ## 7. Dashboard Preview
