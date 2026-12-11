@@ -66,7 +66,7 @@
 
 ---
 
-## 6. financial-data-analysis/
+financial-data-analysis/
 ├── .streamlit/
 │   └── config.toml                        # Dark theme settings
 ├── assets/
@@ -91,7 +91,6 @@
 ├── app.py                                 # Main Streamlit dashboard
 ├── requirements.txt                       # Python dependencies
 └── README.md                              # Project documentation
-
 ---
 
 ## 7. Dashboard Preview
@@ -144,7 +143,7 @@ streamlit run app.py
  
   ---
   
-  11. Contributors-
+  ## 11. Contributors-
       
-Contributors: Likitha M S
-GitHub: github.com/likithams09
+** Contributors: Likitha M S
+** GitHub: github.com/likithams09
