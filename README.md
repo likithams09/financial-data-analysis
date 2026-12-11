@@ -2,8 +2,6 @@
 
 [![Launch Live Dashboard](https://img.shields.io/badge/Launch_Live_Dashboard-BudgetPlanner-10B981?style=for-the-badge&logo=streamlit&logoColor=white)](https://financial-data-analysis-fithijddtqfnzgarvjcdd4.streamlit.app/)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-2563EB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Scikit-Learn](https://img.shields.io/badge/ML-Scikit--Learn-F59E0B?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![Plotly](https://img.shields.io/badge/Charts-Plotly-8B5CF6?style=for-the-badge&logo=plotly&logoColor=white)](https://plotly.com/)
 
 > **Turn 2,461 raw ledger entries into clear cashflow intelligence, automated anomaly detection, and 3-month financial forecasts.**
 
